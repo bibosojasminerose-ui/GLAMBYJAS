@@ -1,0 +1,47 @@
+/* ===== SERVICES PAGE CONTAINER ===== */
+main.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+
+    
+}
+
+/* ===== HEADINGS ===== */
+main.container h2,
+main.container h3 {
+    color: #111;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* ===== PARAGRAPHS ===== */
+main.container p {
+    color: #333;
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 14px;
+}
+
+/* ===== SERVICES LIST ===== */
+.services {
+    list-style: none; /* remove bullets */
+    padding: 0;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.services li {
+    text-align: left;
+    padding: 15px 20px;
+    border-radius: 10px;
+    background-color: #fafafa; /* subtle card look */
+    border: 1px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+/* Hover
